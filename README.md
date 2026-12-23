@@ -1,23 +1,29 @@
 # Ask Well
 
-A website for designing a research interview.
+A free website for preparing and holding a research interview: https://stierlitzx.github.io/ask-well/
 
-**Open it:** https://stierlitzx.github.io/ask-well/
+Owner and author: **Serikov Meiirzhan**, Kazakh Ablai Khan University of International Relations and World Languages, Almaty, 2026. Project for the course Planning and Organizing Scientific Research.
 
-![Ask Well](img/preview.png)
+## What it does
 
-With the site you can check one interview question for common faults (leading, double, closed, academic), find an interview format, and build a five-part interview guide with a time count. The guide can be copied, printed or downloaded for Word. Three samples are included. They show design, not research results.
+- Guides in five parts, with probes, minutes and drag to reorder. Several guides, copies, undo
+- Checks every question for leading, double, closed and academic wording (simple English word rules)
+- Finds a format with four questions
+- Interview mode: one question on the screen, notes, a clock, sound recording with consent
+- Answers side by side, export to Excel (CSV) and Word, print
+- Half a page for the methodology chapter from your own numbers
+- A guide can be shared as a link; the questions travel inside the address
+- Works without the internet after the first visit
 
-The question checker works with simple word rules and understands only English, so it can be wrong.
+## How it is made
 
-## Run it locally
+Plain HTML, CSS and JavaScript on GitHub Pages, with no server, no accounts and no build step. Guides and notes are kept in `localStorage`, sound in `IndexedDB`, only in the browser of the user.
 
-The site is plain HTML, CSS and JavaScript, with no build step. Open `index.html` in a browser.
+| File | What is inside |
+| --- | --- |
+| `index.html`, `steps.html`, `samples.html`, `research.html` | Public pages |
+| `app.html`, `js/app.js` | The workspace |
+| `js/core.js` | Question rules, samples, storage, export |
+| `sw.js` | Work without the internet |
 
-## Author
-
-Serikov Meiirzhan, Kazakh Ablai Khan University of International Relations and World Languages, Almaty, 2026. Made for the course Planning and Organizing Scientific Research.
-
-## Credits
-
-Photos: [Unsplash](https://unsplash.com/license). Fonts: Roboto Flex, Bricolage Grotesque (SIL Open Font License, see `OFL.txt`). Sources are listed at the bottom of the site.
+Fonts: Golos Text, Bricolage Grotesque and Roboto Flex (SIL Open Font License, see `OFL.txt`). Icons: Lucide (ISC). Photo of the recorder: [Unsplash](https://unsplash.com/photos/EaebUAbTzBc), retouched.

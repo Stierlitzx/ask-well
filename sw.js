@@ -1,0 +1,5 @@
+/* Works without the internet: fresh files first, saved copies when there is no connection */
+const C='askwell-2',F=['./','app.html','steps.html','samples.html','research.html','css/site.css','css/app.css','js/icons.js','js/core.js','js/app.js','fonts/golos-text-latin-wght-normal.woff2','fonts/golos-text-cyrillic-wght-normal.woff2','fonts/golos-text-cyrillic-ext-wght-normal.woff2','fonts/bricolage-grotesque-latin-opsz-normal.woff2','fonts/wordmark.woff2','img/icon.png'];
+self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)));self.skipWaiting()});
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=C).map(x=>caches.delete(x)))).then(()=>clients.claim())));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin)return;e.respondWith(fetch(e.request).then(r=>{if(r.ok){const k=r.clone();caches.open(C).then(c=>c.put(u.pathname,k))}return r}).catch(()=>caches.match(u.pathname).then(r=>r||Response.error())))});
