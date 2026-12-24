@@ -14,6 +14,7 @@ Owner and author: **Serikov Meiirzhan**, Kazakh Ablai Khan University of Interna
 - Half a page for the methodology chapter from your own numbers
 - A guide can be shared as a link; the questions travel inside the address
 - Works without the internet after the first visit
+- The first page is a 3D scene: a question typed there is written on a cassette and its fault becomes the headline. Phones and browsers without WebGL get still pictures
 
 ## How it is made
 
@@ -24,6 +25,11 @@ Plain HTML, CSS and JavaScript on GitHub Pages, with no server, no accounts and 
 | `index.html`, `steps.html`, `samples.html`, `research.html` | Public pages |
 | `app.html`, `js/app.js` | The workspace |
 | `js/core.js` | Question rules, samples, storage, export |
+| `js/land.js`, `js/set.js`, `js/paper.js`, `js/plan.js`, `js/tape.js` | The 3D scene of the first page |
+| `3d/` | Models, textures, light and the pictures made from the scene |
+| `vendor/three.js` | three.js (MIT) |
 | `sw.js` | Work without the internet |
 
-Fonts: Golos Text, Bricolage Grotesque and Roboto Flex (SIL Open Font License, see `OFL.txt`). Icons: Lucide (ISC). Photo of the recorder: [Unsplash](https://unsplash.com/photos/EaebUAbTzBc), retouched.
+Recorder and cassettes: the Cassette Player model from [Poly Haven](https://polyhaven.com/) (CC0), with the print and colours changed for this site. Surface scans and room light: Poly Haven (CC0). The letters, phone and paper were made for the site in Blender.
+
+Fonts: Google Sans Flex, Golos Text, Roboto Flex and Nanum Pen Script (SIL Open Font License, see `OFL.txt`). Icons: Lucide (ISC).

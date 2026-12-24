@@ -21,7 +21,7 @@ function side(p,id){const cur=x=>x?' aria-current="page"':'';
 
 /* list of guides */
 function home(){
-  if(!DB.g.length){V.innerHTML=`<div class="emp"><h1>Start your first guide</h1><p>Take a sample and change the topic, or begin with five empty parts</p></div><ul class="ls" style="max-width:760px">${SAMPLES.map(s=>`<li><div><h3>${s.key=='empty'?'Empty guide':esc(s.title)}</h3><p>${esc(s.about)}</p></div><button type="button" class="b" data-a="use" data-k="${s.key}">Use</button></li>`).join('')}</ul>`;return}
+  if(!DB.g.length){V.innerHTML=`<div class="empg"><div><div class="emp"><h1>Start your first guide</h1><p>Take a sample and change the topic, or begin with five empty parts</p></div><ul class="ls" style="max-width:760px">${SAMPLES.map(s=>`<li><div><h3>${s.key=='empty'?'Empty guide':esc(s.title)}</h3><p>${esc(s.about)}</p></div><button type="button" class="b" data-a="use" data-k="${s.key}">Use</button></li>`).join('')}</ul></div><img src="3d/hero-m.webp" width="1080" height="1720" alt=""></div>`;return}
   V.innerHTML=`<div class="hd"><h1 style="flex:1">Guides</h1></div><ul class="ls">${[...DB.g].sort((a,b)=>b.updated-a.updated).map(g=>{const n=DB.of(g.id).length,r=DB.s.find(s=>s.gid==g.id&&s.state=='running');return`<li data-id="${g.id}"><a href="#/guide/${g.id}"><h3>${esc(g.title||'Untitled')}</h3><p>${FORMATS[g.format]}, ${plural(mainQ(g).length,'main question')}, ${total(g)} min</p></a><div class="mt">${r?'<span class="rec off">Interview not finished</span>':n?plural(n,'interview'):'No interviews yet'}<br>${ago(g.updated)}</div>${menu(mi('dup','Make a copy','copy')+mi('jsong','Save to a file','download')+'<hr>'+mi('del','Delete','trash-2'))}</li>`}).join('')}</ul>`}
 
 /* guide */
