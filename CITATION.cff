@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use Ask Well in a study, please cite it as below."
+type: software
+title: "Ask Well"
+abstract: "A free website for preparing and holding a research interview."
+authors:
+  - family-names: "Serikov"
+    given-names: "Meiirzhan"
+    affiliation: "Kazakh Ablai Khan University of International Relations and World Languages"
+  - family-names: "Ayazgaliyev"
+    given-names: "Aibek"
+url: "https://stierlitzx.github.io/ask-well/"
+repository-code: "https://github.com/Stierlitzx/ask-well"
+date-released: "2026-12-25"
