@@ -17,7 +17,7 @@ function side(p,id){const cur=x=>x?' aria-current="page"':'';
 <h2>Guides</h2><nav class="nv" aria-label="Guides"><a href="#/"${cur(p=='')}>${I('list-checks')}<span>All guides</span><small class="num">${DB.g.length||''}</small></a>${[...DB.g].sort((a,b)=>b.updated-a.updated).slice(0,8).map(g=>`<a href="#/guide/${g.id}"${cur(id==g.id)}>${I('file-text')}<span>${esc(g.title||'Untitled')}</span><small class="num">${DB.of(g.id).length||''}</small></a>`).join('')}</nav>
 <h2>Help with design</h2><nav class="nv" aria-label="Tools"><a href="#/check"${cur(p=='check')}>${I('message-circle-question')}<span>Check a question</span></a><a href="#/format"${cur(p=='format')}>${I('compass')}<span>Find a format</span></a><a href="steps.html">${I('book-open')}<span>Seven steps</span></a><a href="samples.html">${I('quote')}<span>Samples</span></a></nav>
 <h2>Backup</h2><nav class="nv" aria-label="Backup"><button type="button" data-a="backup">${I('hard-drive-download')}<span>Save everything to a file</span></button><button type="button" data-a="restore">${I('upload')}<span>Open a saved file</span></button></nav>
-<p class="ft">Guides, notes and sound stay in this browser. Nothing is sent anywhere.<br><br>© 2026 Serikov Meiirzhan</p>`}
+<p class="ft">Guides, notes and sound stay in this browser. Nothing is sent anywhere.<br><br>© 2026 Serikov Meiirzhan<br>Site by Aibek Ayazgaliyev</p>`}
 
 /* list of guides */
 function home(){

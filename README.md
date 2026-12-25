@@ -4,6 +4,8 @@ A free website for preparing and holding a research interview: https://stierlitz
 
 Owner and author: **Serikov Meiirzhan**, Kazakh Ablai Khan University of International Relations and World Languages, Almaty, 2026. Project for the course Planning and Organizing Scientific Research.
 
+Design and development: **Aibek Ayazgaliyev** ([@Stierlitzx](https://github.com/Stierlitzx)).
+
 ## What it does
 
 - Guides in five parts, with probes, minutes and drag to reorder. Several guides, copies, undo
